@@ -1,2 +1,6 @@
 Hello Git
+<<<<<<< HEAD
 Last chamge
+=======
+More content
+>>>>>>> 85199480e276217f551fb57584c0f20057557870
